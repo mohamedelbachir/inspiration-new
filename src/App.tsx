@@ -35,7 +35,7 @@ const RepoImage = ({ repo }: { repo: Repo }) => {
   const [isLoading, setIsLoading] = useState(true);
 
   const candidateUrls = [
-    `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/preview.png`,
+    `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/readme-images/desktop.png`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/preview.jpg`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.png`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.jpg`,
@@ -157,15 +157,15 @@ export default function App() {
   const [error, setError] = useState(null);
   const [activeTab, setActiveTab] = useState("all");
   const [favorites, setFavorites] = useState<Repo[]>(() => {
-    const saved = localStorage.getItem("bedimcode_favorites");
+    const saved = localStorage.getItem("codewithsadee_favorites");
     return saved ? JSON.parse(saved) : [];
   });
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 8;
-  const targetUser = "bedimcode";
+  const targetUser = "codewithsadee";
 
   useEffect(() => {
-    localStorage.setItem("bedimcode_favorites", JSON.stringify(favorites));
+    localStorage.setItem("codewithsadee_favorites", JSON.stringify(favorites));
   }, [favorites]);
 
   useEffect(() => {
