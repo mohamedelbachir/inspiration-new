@@ -39,6 +39,7 @@ const RepoImage = ({ repo }: { repo: Repo }) => {
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/website-demo-image/desktop.png`,
     `https://ik.imagekit.io/${repo.owner.login}/${repo.name}/Thumbnail-github.png`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.png`,
+    `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/design/desktop-design.jpg`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.jpg`,
   ];
 
