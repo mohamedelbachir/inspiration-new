@@ -36,7 +36,8 @@ const RepoImage = ({ repo }: { repo: Repo }) => {
 
   const candidateUrls = [
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/readme-images/desktop.png`,
-    `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/preview.jpg`,
+    `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/website-demo-image/desktop.png`,
+    `https://ik.imagekit.io/${repo.owner.login}/${repo.name}/Thumbnail-github.png`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.png`,
     `https://raw.githubusercontent.com/${repo.owner.login}/${repo.name}/${repo.default_branch}/assets/img/preview.jpg`,
   ];
